@@ -5,12 +5,12 @@
 
 ## Zweck
 Autonome Drohne, die einen Schwimmteich vermisst; aus den Daten entsteht ein 3D-Modell.
-Annahme (nicht bestätigt): Es geht um Form, Tiefenprofil und Volumen, nicht um feine Details.
+Bestätigt: Es geht um Form, Tiefenprofil und Volumen, nicht um feine Details.
 
 ## Ziele
 - Tauchtiefe max. 5 m, Auslegung auf 10 m (ca. 1 bar Überdruck)
 - Betriebszeit 30 min (Wunsch)
-- Herstellung im FDM-Drucker, PETG oder ASA, Teile höchstens 220 × 220 × 250 mm (Annahme)
+- Herstellung im FDM-Drucker, PETG oder ASA, Teile höchstens 220 × 220 × 250 mm (bestätigt)
 - Einbauplatz für die spätere Elektronik
 
 **Nicht enthalten:** Elektronik, Verkabelung, Firmware, Navigation, Auswertung der Messdaten.
@@ -36,4 +36,4 @@ Annahme (nicht bestätigt): Es geht um Form, Tiefenprofil und Volumen, nicht um 
 
 ## Spielraum für die Konstruktion
 Genaue Maße, Wandstärken, Schraubenpositionen und Aufteilung der Druckteile.
-Thruster-Aufnahmen sind anpassbar, solange kein Modell feststeht.
+Thruster-Aufnahmen sind anpassbar, da noch keine Thruster vorhanden sind (ausgelegt auf ca. 100 mm Durchmesser).
