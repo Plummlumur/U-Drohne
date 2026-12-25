@@ -23,7 +23,7 @@ Bestätigt: Es geht um Form, Tiefenprofil und Volumen, nicht um feine Details.
 3. **Boot mit Echolot:** GPS durchgehend verfügbar, taucht aber nicht.
 
 ## Aufbau
-- Durchfluteter Rahmen, ca. 450 × 350 × 250 mm, 4–5 kg
+- Durchfluteter Rahmen, ca. 450 × 350 × 250 mm; geplant 4–5 kg, nach Konstruktion ca. 9,2 kg (berechnet)
 - Acrylrohr 110 mm außen, ca. 300 mm lang; Endkappen mit doppeltem O-Ring,
   eine mit Kabeldurchführungen und Entlüftung; Kappen gefräst oder gedruckt und mit Epoxid versiegelt
 - 6 Thruster: 4 schräg (Fahren, Drehen, seitwärts), 2 senkrecht (Tauchen)
@@ -37,3 +37,11 @@ Bestätigt: Es geht um Form, Tiefenprofil und Volumen, nicht um feine Details.
 ## Spielraum für die Konstruktion
 Genaue Maße, Wandstärken, Schraubenpositionen und Aufteilung der Druckteile.
 Thruster-Aufnahmen sind anpassbar, da noch keine Thruster vorhanden sind (ausgelegt auf ca. 100 mm Durchmesser).
+
+## Offen nach der Sicherheitsprüfung (2026-12-25)
+Noch nicht im CAD-Modell umgesetzt, wartet auf Freigabe:
+- Magnetischer Hauptschalter für die Motoren, von außen bedienbar, Grundstellung „aus“
+- Entlüftung mit Schlauchanschluss und Stopfen für den Unterdrucktest
+- Hauptsicherung festlegen (vorläufig max. 30 A, Akkukabel min. 4 mm²)
+- Engere Schutzgitter (Spalt höchstens 5 mm)
+- Vordere Kappe mit Fenster und Acrylrohr sind noch nicht per Festigkeitstest geprüft
