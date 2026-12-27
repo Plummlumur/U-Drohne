@@ -17,9 +17,14 @@
 - NiMH-Akku 7,2 V / 3000 mAh, Magnetstecker als Hauptschalter
 - Ultraschallsensor nach unten, Drucksensor, GPS im Turm
 
-## Offen nach der Sicherheitsprüfung (2026-12-25)
-Noch nicht im CAD-Modell umgesetzt, wartet auf Freigabe:
-- Sicherung 10 A direkt an jedem Akku, vor dem Stecker
-- Abschaltung bei leerem Akku (ca. 6,0 V, trennt alles) und Wasserstoff-Katalysator im Rohr
-- Zugstange isolieren (nahe an Akku und Steuerplatine)
-- Software: Motorfreigabe erst ca. 10 s nach dem Einschalten
+## Sicherheitsänderungen (freigegeben, eingebaut am 2026-12-27)
+- Sicherung 10 A an jedem Akku, 4 mm vor dem Akku und vor dem Stecker (XT60)
+- Unterspannungsschutz: soll bei 6,0 V alles abschalten und aus bleiben
+- Wasserstoff-Katalysator hinten oben im Rohr
+- Zugstange und Muttern isoliert, bis auf die letzte Mutter an der hinteren Kappe und die Dichthülse
+- Ballastblock 63 mm statt 81 mm, damit der Auftrieb gleich bleibt
+
+## Offen
+- Passende Kaufteile für Unterspannungsschutz und Katalysator sind noch nicht gefunden
+- Software: Motorfreigabe erst ca. 10 s nach dem Einschalten, Auftauchen ab ca. 6,6 V
+- Motoren, Servo, Sensor und Akku sind Platzhalter; vor dem Druck an gekaufte Teile anpassen
