@@ -22,9 +22,9 @@
 - Unterspannungsschutz: soll bei 6,0 V alles abschalten und aus bleiben
 - Wasserstoff-Katalysator hinten oben im Rohr
 - Zugstange und Muttern isoliert, bis auf die letzte Mutter an der hinteren Kappe und die Dichthülse
-- Ballastblock 63 mm statt 81 mm, damit der Auftrieb gleich bleibt
+- Ballastblock 20 × 20 × 67 mm (Stand 2026-12-28), damit der Auftrieb gleich bleibt
 
 ## Offen
-- Passende Kaufteile für Unterspannungsschutz und Katalysator sind noch nicht gefunden
+- Abschaltmodul nicht lieferbar, Katalysator ungeklärt: siehe [Kaufteile](../../mini-u-boot-kaufteile.md)
 - Software: Motorfreigabe erst ca. 10 s nach dem Einschalten, Auftauchen ab ca. 6,6 V
-- Motoren, Servo, Sensor und Akku sind Platzhalter; vor dem Druck an gekaufte Teile anpassen
+- Gekaufte Teile nachmessen, vor allem den Körperdurchmesser der Motoren, erst dann Düsen drucken
